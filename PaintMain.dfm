@@ -1,0 +1,2 @@
+object PaintForm: TPaintForm
+end

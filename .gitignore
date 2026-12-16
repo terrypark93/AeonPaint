@@ -1,0 +1,6 @@
+/Win64/dcu/
+/Win64/Debug/
+*.dcu
+*.dproj.local
+*.identcache
+__history/
